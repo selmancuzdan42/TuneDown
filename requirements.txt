@@ -1,0 +1,7 @@
+# YouTube Müzik İndirici - Gerekli Kütüphaneler
+
+# YouTube video indirme
+pytubefix>=7.0.0
+winget install ffmpeg # bu komut Windows için FFmpeg yükler
+# Not: FFmpeg sistem düzeyinde kurulmalıdır (pip ile yüklenmez)
+# FFmpeg kurulum talimatları için README.md dosyasına bakın
